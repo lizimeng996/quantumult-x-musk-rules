@@ -1,12 +1,12 @@
 # NAME: X
 # AUTHOR: lizimeng996
 # REPO: https://github.com/lizimeng996/quantumult-x-musk-rules
-# UPDATED: 2026-11-08 17:15:04
-# HOST-SUFFIX: 39
+# UPDATED: 2026-12-02 03:38:09
+# HOST-SUFFIX: 41
 # IP-CIDR: 12
 # IP6-CIDR: 3
 # IP-ASN: 1
-# TOTAL: 55
+# TOTAL: 57
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,cursor-cdn.com
@@ -18,9 +18,11 @@ DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,periscope.tv
 DOMAIN-SUFFIX,pscp.tv
 DOMAIN-SUFFIX,spacex.com
+DOMAIN-SUFFIX,spacexsi.com
 DOMAIN-SUFFIX,starlink.com
 DOMAIN-SUFFIX,starshield.com
 DOMAIN-SUFFIX,t.co
