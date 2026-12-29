@@ -1,7 +1,7 @@
 # NAME: Grok
 # AUTHOR: lizimeng996
 # REPO: https://github.com/lizimeng996/quantumult-x-musk-rules
-# UPDATED: 2026-12-02 03:38:09
+# UPDATED: 2026-12-29 17:47:29
 # HOST-SUFFIX: 7
 # TOTAL: 7
 HOST-SUFFIX,grok.com,Grok

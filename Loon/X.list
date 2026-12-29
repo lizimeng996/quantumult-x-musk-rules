@@ -1,12 +1,14 @@
 # NAME: X
 # AUTHOR: lizimeng996
 # REPO: https://github.com/lizimeng996/quantumult-x-musk-rules
-# UPDATED: 2026-12-02 03:38:09
+# UPDATED: 2026-12-29 17:47:29
+# HOST: 1
 # HOST-SUFFIX: 41
 # IP-CIDR: 12
 # IP6-CIDR: 3
 # IP-ASN: 1
-# TOTAL: 57
+# TOTAL: 58
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,cursor-cdn.com
